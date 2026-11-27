@@ -8,7 +8,7 @@ st.set_page_config(page_title="Veiculos", layout="wide")
 
 
 # Cabeçario=====================
-st.header("Cabeçario")
+st.header("O Cabeçario")
 
 #Barra Lateral=================
 st.sidebar.header("Controlers")
